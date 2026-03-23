@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Plus+Jakarta+Sans:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#31120a",
+              "primary-fixed": "#ffdbd2",
+              "surface": "#fcf9f3",
+              "on-surface-variant": "#55433e",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#f2b9ab",
+              "secondary-fixed": "#ffdbd2",
+              "on-error": "#ffffff",
+              "outline-variant": "#dbc1bb",
+              "secondary": "#7f5348",
+              "primary-container": "#b45b44",
+              "on-secondary-fixed-variant": "#643c32",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e5e2dc",
+              "on-primary-fixed-variant": "#7a2f1c",
+              "on-tertiary-fixed-variant": "#005144",
+              "primary": "#95442e",
+              "on-background": "#1c1c18",
+              "outline": "#88726d",
+              "on-tertiary": "#ffffff",
+              "tertiary": "#006859",
+              "surface-container": "#f0eee8",
+              "on-surface": "#1c1c18",
+              "tertiary-fixed-dim": "#68d9c2",
+              "tertiary-container": "#008471",
+              "inverse-on-surface": "#f3f0ea",
+              "surface-dim": "#dcdad4",
+              "on-secondary": "#ffffff",
+              "surface-bright": "#fcf9f3",
+              "surface-container-high": "#ebe8e2",
+              "tertiary-fixed": "#86f6dd",
+              "inverse-primary": "#ffb4a2",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#f4fffa",
+              "primary-fixed-dim": "#ffb4a2",
+              "on-tertiary-fixed": "#00201a",
+              "on-primary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fcf9f3",
+              "on-secondary-container": "#7a4f44",
+              "secondary-container": "#fec4b6",
+              "on-primary-container": "#fffbff",
+              "on-primary-fixed": "#3c0800",
+              "surface-container-low": "#f6f3ed",
+              "inverse-surface": "#31312d",
+              "surface-variant": "#e5e2dc",
+              "surface-tint": "#984631"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+      .font-newsreader {
+        font-family: 'Newsreader', serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col items-center">
+<!-- Header / Brand Anchor (Suppressed Nav as per "The Destination Rule") -->
+<header class="w-full px-8 py-10 max-w-lg flex justify-between items-center">
+<span class="font-newsreader italic text-2xl font-bold text-primary tracking-tight">Studio</span>
+<button class="text-on-surface-variant font-body font-semibold text-sm tracking-wide hover:opacity-70 transition-opacity">Skip</button>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-1 w-full max-w-lg px-6 flex flex-col">
+<!-- Hero "Editorial Float" Concept -->
+<div class="relative w-full aspect-[4/5] mb-12">
+<!-- Large Image with XL Radius -->
+<div class="absolute inset-0 bg-surface-container overflow-hidden rounded-xl">
+<img alt="Stylized 3D render of a modern minimal living room" class="w-full h-full object-cover" data-alt="Minimalist 3D architectural render of a living room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXoqbFfV_wShPWmaF3gWVwjzcgmEL3rs4XFkcqrJ74Avkf0zuUhcKDPkUIfj1SWzMRiq3dFzF91IGwcvKTXpSlsA0uLEGTg1ldI2j-rnLfaxAAF-62euqYDty-2egi9A3KpWhqfLCWV6R8GkMRt2c6bQ1mLChhoyE1tM6M_TT5Vi4Gaw5ZNJCEnkeFn-u5Olm-HMiFOQQr3Nt1_eis56auutTMAf1z9qXB9xriiiX36gDPxpoauc8NedP8lVaWJmU1QV-sv_S1Netr"/>
+</div>
+<!-- Glassmorphism Floating Badge -->
+<div class="absolute top-6 left-6 bg-surface/80 backdrop-blur-xl px-4 py-2 rounded-full flex items-center gap-2 shadow-sm border border-white/20">
+<span class="material-symbols-outlined text-primary text-xl" style="font-variation-settings: 'FILL' 1;">view_in_ar</span>
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">AI Scanner</span>
+</div>
+</div>
+<!-- Copy Section -->
+<div class="space-y-6 text-left">
+<h1 class="font-newsreader text-5xl leading-[1.1] tracking-tight text-on-background italic">
+                Capture your <span class="not-italic font-semibold text-primary">space.</span>
+</h1>
+<p class="text-on-surface-variant text-lg leading-relaxed max-w-[90%]">
+                Use your camera to scan any room with AI-powered precision. Create the home you've always imagined.
+            </p>
+</div>
+<!-- Pagination & Actions -->
+<div class="mt-auto pt-12 pb-10 flex flex-col gap-10">
+<!-- Pagination Indicators -->
+<div class="flex gap-2">
+<div class="h-1.5 w-8 rounded-full bg-primary"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-surface-container-highest"></div>
+<div class="h-1.5 w-1.5 rounded-full bg-surface-container-highest"></div>
+</div>
+<!-- Primary Action -->
+<div class="flex items-center justify-between">
+<button class="bg-primary text-on-primary font-body font-bold text-lg px-12 py-5 rounded-full shadow-lg hover:opacity-90 active:scale-95 transition-all flex items-center gap-3">
+                    Next
+                    <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<!-- Secondary decorative element -->
+<div class="w-12 h-12 rounded-full border border-outline-variant/30 flex items-center justify-center">
+<span class="text-xs font-bold text-on-surface-variant">01</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Sub-page Logic: Navigation shell is suppressed for linear onboarding journey -->
+</body></html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Plus+Jakarta+Sans:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#31120a",
+              "primary-fixed": "#ffdbd2",
+              "surface": "#fcf9f3",
+              "on-surface-variant": "#55433e",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#f2b9ab",
+              "secondary-fixed": "#ffdbd2",
+              "on-error": "#ffffff",
+              "outline-variant": "#dbc1bb",
+              "secondary": "#7f5348",
+              "primary-container": "#b45b44",
+              "on-secondary-fixed-variant": "#643c32",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e5e2dc",
+              "on-primary-fixed-variant": "#7a2f1c",
+              "on-tertiary-fixed-variant": "#005144",
+              "primary": "#95442e",
+              "on-background": "#1c1c18",
+              "outline": "#88726d",
+              "on-tertiary": "#ffffff",
+              "tertiary": "#006859",
+              "surface-container": "#f0eee8",
+              "on-surface": "#1c1c18",
+              "tertiary-fixed-dim": "#68d9c2",
+              "tertiary-container": "#008471",
+              "inverse-on-surface": "#f3f0ea",
+              "surface-dim": "#dcdad4",
+              "on-secondary": "#ffffff",
+              "surface-bright": "#fcf9f3",
+              "surface-container-high": "#ebe8e2",
+              "tertiary-fixed": "#86f6dd",
+              "inverse-primary": "#ffb4a2",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#f4fffa",
+              "primary-fixed-dim": "#ffb4a2",
+              "on-tertiary-fixed": "#00201a",
+              "on-primary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fcf9f3",
+              "on-secondary-container": "#7a4f44",
+              "secondary-container": "#fec4b6",
+              "on-primary-container": "#fffbff",
+              "on-primary-fixed": "#3c0800",
+              "surface-container-low": "#f6f3ed",
+              "inverse-surface": "#31312d",
+              "surface-variant": "#e5e2dc",
+              "surface-tint": "#984631"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+body {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    background-color: #fcf9f3
+    }
+.hero-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url(https://lh3.googleusercontent.com/aida-public/AB6AXuA4JfEVLvUZAuE_3VWmjt_Fqu_P6vXwn5O0SEBL25bEA637U-YP_DGEMvkOFLxP4nhVynRWifdrY8vsmf3u-XU1GLklFZe0NFkspAaFPOIvDuYUT2g7bRYB_LudiOk6g-EZEd5q2K9DZKW0UV0cXaCJu1hB9FQYKU_nWkH_puWtDwtY-7vmKsuedvKWu0_-AVCMieckTRFqPPzStU1o16ETBVMqHuux1kBwC0EGOkLAvN1E7uqUAkWhPYzPDluZ6WuG1iHe6eKHRf_t);
+    background-size: cover;
+    background-position: center
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="flex flex-col min-h-screen overflow-hidden">
+<!-- Full-bleed background -->
+<div class="fixed inset-0 hero-bg z-0" data-alt="Sunlit cozy minimalist living room interior"></div>
+<!-- Main Content Canvas -->
+<main class="relative z-10 flex flex-col justify-end min-h-screen">
+<!-- Subtle Top Branding (Visible only if navigation is suppressed as per Shell Rules) -->
+<div class="absolute top-0 left-0 w-full p-8 hidden md:block">
+<span class="font-headline italic text-white text-3xl tracking-tight opacity-90">CasaCanvas</span>
+</div>
+<!-- Authentication Card - Bottom Anchored -->
+<section class="bg-surface-container-lowest rounded-t-[32px] px-8 pt-12 pb-16 md:max-w-md md:mx-auto md:mb-12 md:rounded-b-[32px] shadow-[0_-4px_40px_rgba(85,67,62,0.1)]">
+<div class="flex flex-col items-center text-center space-y-6">
+<!-- Logo -->
+<div class="space-y-2">
+<h1 class="font-headline font-bold text-primary text-[36px] tracking-tight leading-none">
+                        CasaCanvas
+                    </h1>
+<p class="font-body text-on-surface-variant tracking-wide font-medium">
+                        Design your sanctuary.
+                    </p>
+</div>
+<!-- Spacer -->
+<div class="h-4"></div>
+<!-- Primary Action -->
+<div class="w-full space-y-4">
+<button class="w-full bg-[#C86B53] hover:bg-[#b45b44] text-white py-4 px-6 rounded-full font-label font-semibold tracking-wide flex items-center justify-center gap-3 transition-transform active:scale-95 duration-200">
+<!-- Custom SVG for Apple Logo -->
+<svg class="w-5 h-5 fill-current" viewbox="0 0 384 512" xmlns="http://www.w3.org/2000/svg">
+<path d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"></path>
+</svg>
+                        Continue with Apple
+                    </button>
+<button class="w-full bg-surface-container text-on-surface-variant hover:bg-surface-container-high py-4 px-6 rounded-full font-label font-semibold tracking-wide flex items-center justify-center gap-3 transition-transform active:scale-95 duration-200">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+                        Continue with Email
+                    </button>
+</div>
+<!-- Secondary Actions -->
+<div class="pt-4 flex flex-col space-y-4 w-full">
+<div class="flex items-center justify-center space-x-1">
+<span class="text-on-surface-variant font-body text-sm">Already have an account?</span>
+<a class="text-primary font-body font-bold text-sm hover:underline underline-offset-4 decoration-2 decoration-primary-fixed" href="#">Sign In</a>
+</div>
+<p class="text-[11px] text-outline px-6 leading-relaxed font-body uppercase tracking-tighter opacity-60">
+                        By continuing, you agree to our <a class="underline" href="#">Terms of Service</a> &amp; <a class="underline" href="#">Privacy Policy</a>.
+                    </p>
+</div>
+</div>
+</section>
+</main>
+<!-- Navigation Shell Suppression: As per rules, suppressed for Login/Welcome screen -->
+<!-- FAB Suppression: As per rules, suppressed for Transactional/Focused screen -->
+</body></html>

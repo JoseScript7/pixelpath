@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Profile - Studio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#31120a",
+              "primary-fixed": "#ffdbd2",
+              "surface": "#fcf9f3",
+              "on-surface-variant": "#55433e",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#f2b9ab",
+              "secondary-fixed": "#ffdbd2",
+              "on-error": "#ffffff",
+              "outline-variant": "#dbc1bb",
+              "secondary": "#7f5348",
+              "primary-container": "#b45b44",
+              "on-secondary-fixed-variant": "#643c32",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e5e2dc",
+              "on-primary-fixed-variant": "#7a2f1c",
+              "on-tertiary-fixed-variant": "#005144",
+              "primary": "#95442e",
+              "on-background": "#1c1c18",
+              "outline": "#88726d",
+              "on-tertiary": "#ffffff",
+              "tertiary": "#006859",
+              "surface-container": "#f0eee8",
+              "on-surface": "#1c1c18",
+              "tertiary-fixed-dim": "#68d9c2",
+              "tertiary-container": "#008471",
+              "inverse-on-surface": "#f3f0ea",
+              "surface-dim": "#dcdad4",
+              "on-secondary": "#ffffff",
+              "surface-bright": "#fcf9f3",
+              "surface-container-high": "#ebe8e2",
+              "tertiary-fixed": "#86f6dd",
+              "inverse-primary": "#ffb4a2",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#f4fffa",
+              "primary-fixed-dim": "#ffb4a2",
+              "on-tertiary-fixed": "#00201a",
+              "on-primary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fcf9f3",
+              "on-secondary-container": "#7a4f44",
+              "secondary-container": "#fec4b6",
+              "on-primary-container": "#fffbff",
+              "on-primary-fixed": "#3c0800",
+              "surface-container-low": "#f6f3ed",
+              "inverse-surface": "#31312d",
+              "surface-variant": "#e5e2dc",
+              "surface-tint": "#984631"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #fcf9f3;
+      }
+      .font-newsreader { font-family: 'Newsreader', serif; }
+      .font-plus-jakarta { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background antialiased">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-[#fcf9f3] dark:bg-stone-950">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<button class="text-[#95442e] dark:text-[#fec4b6] active:scale-95 duration-200 transition-opacity hover:opacity-80">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-newsreader italic text-2xl tracking-tight text-[#95442e] dark:text-[#fec4b6]">Studio</h1>
+<button class="text-[#95442e] dark:text-[#fec4b6] active:scale-95 duration-200 transition-opacity hover:opacity-80">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+<div class="bg-[#f0eee8] dark:bg-stone-900 h-[1px] w-full"></div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pb-32 pt-10">
+<!-- Hero Section: Profile Header -->
+<section class="flex flex-col md:flex-row items-center md:items-end gap-8 mb-16">
+<div class="relative">
+<div class="w-40 h-40 md:w-56 md:h-56 rounded-full overflow-hidden bg-surface-container-high border-4 border-surface-container-lowest shadow-sm">
+<img alt="Maya's Portrait" class="w-full h-full object-cover" data-alt="Modern minimalist portrait of a woman named Maya" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnOtJUcYuGtutNk-xFIdcBZG2fVQAKeZQPNzyDTGtW2CmiTLuxpYocpFF7t8QHJMafVRr_0VEscolJk2uVTbSylO8fpN7XyE4CVJVZpTGaMRjr2rtxwttd5rNIray_H6xeAdgMB6j14fXLKYf62cabY5p2vO27GIOs8b64vKX1ipyVwAhD74X9vzhjqiVU9YOyHuZEH2snvl1Vj5x-lf4eSW7c9TzWezsYEnq9OunVuZkHC528tRu-UgudjRrRg-MSDg466RCsxFzx"/>
+</div>
+<div class="absolute bottom-2 right-2 bg-primary p-2 rounded-full text-white shadow-lg">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span>
+</div>
+</div>
+<div class="text-center md:text-left">
+<p class="font-plus-jakarta text-primary font-bold uppercase tracking-[0.2em] text-xs mb-2">Welcome Back</p>
+<h2 class="font-newsreader text-5xl md:text-7xl italic font-medium leading-tight text-on-background -ml-1">Maya</h2>
+</div>
+</section>
+<!-- Stats Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+<div class="bg-surface-container-low p-10 rounded-xl flex flex-col justify-between aspect-video md:aspect-auto">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="architecture">architecture</span>
+<div>
+<p class="text-5xl font-newsreader italic text-on-background mb-1">12</p>
+<p class="font-plus-jakarta text-on-surface-variant font-semibold uppercase tracking-widest text-[11px]">Projects Saved</p>
+</div>
+</div>
+<div class="bg-secondary-container p-10 rounded-xl flex flex-col justify-between aspect-video md:aspect-auto">
+<span class="material-symbols-outlined text-on-secondary-container text-4xl" data-icon="filter_vintage">filter_vintage</span>
+<div>
+<p class="text-5xl font-newsreader italic text-on-secondary-container mb-1">42</p>
+<p class="font-plus-jakarta text-on-secondary-container font-semibold uppercase tracking-widest text-[11px]">Items Curated</p>
+</div>
+</div>
+</section>
+<!-- Profile Actions List -->
+<section class="space-y-4">
+<h3 class="font-newsreader text-2xl text-on-surface-variant mb-8 px-2">Account &amp; Studio Settings</h3>
+<a class="group block bg-surface-container-lowest p-6 rounded-lg transition-all hover:bg-surface-container-high" href="#">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-6">
+<div class="bg-surface-container p-3 rounded-full group-hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="history">history</span>
+</div>
+<span class="font-plus-jakarta font-semibold text-lg text-on-surface">Design History</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</a>
+<a class="group block bg-surface-container-lowest p-6 rounded-lg transition-all hover:bg-surface-container-high" href="#">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-6">
+<div class="bg-surface-container p-3 rounded-full group-hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<span class="font-plus-jakarta font-semibold text-lg text-on-surface">Saved Styles</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</a>
+<a class="group block bg-surface-container-lowest p-6 rounded-lg transition-all hover:bg-surface-container-high" href="#">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-6">
+<div class="bg-surface-container p-3 rounded-full group-hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="payments">payments</span>
+</div>
+<span class="font-plus-jakarta font-semibold text-lg text-on-surface">Budget Settings</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</a>
+<a class="group block bg-surface-container-lowest p-6 rounded-lg transition-all hover:bg-surface-container-high" href="#">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-6">
+<div class="bg-surface-container p-3 rounded-full group-hover:bg-surface-container-lowest transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="eco">eco</span>
+</div>
+<span class="font-plus-jakarta font-semibold text-lg text-on-surface">Sustainability Preferences</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant group-hover:translate-x-1 transition-transform" data-icon="chevron_right">chevron_right</span>
+</div>
+</a>
+</section>
+<!-- Decorative Quote / Editorial Section -->
+<section class="mt-24 mb-16 flex flex-col md:flex-row items-center gap-12">
+<div class="w-full md:w-1/2 overflow-hidden rounded-xl">
+<img alt="Inspiration" class="w-full h-80 object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Interior design moodboard with earthy tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVNjW_9NcB2NpV5-CKGG-CF-5c84GbOOFDb5_CurqP2kY5OFRLmfz2crsN-BC-8lp7xt7IXJUEL4oefA-3jmP_ADXuEtTplksMIaQYeIA8OmDiXGduGx2I1D_oPbeyiCOkpuxc3L-Y-dtgZAPB27GPVOAjUnJLAbWD1YFOSXEsmE0rRK3lHroZsjrqXmi01uUILL3SGbSRIF7EE5XD9Az2N4NjmxJyDUG8u8ewfn3QCMy9zJcQTgwIR34ln2tJFh56Ok2_npZ1uzZI"/>
+</div>
+<div class="w-full md:w-1/2">
+<p class="font-newsreader text-3xl italic text-on-surface-variant leading-relaxed">
+                    "The home should be the treasure chest of living."
+                </p>
+<div class="h-[1px] w-24 bg-primary my-6"></div>
+<p class="font-plus-jakarta text-xs uppercase tracking-[0.3em] font-bold text-primary">Le Corbusier</p>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-[32px] bg-[#fcf9f3]/80 dark:bg-stone-950/80 backdrop-blur-xl shadow-[0_-4px_40px_rgba(85,67,62,0.06)]">
+<div class="flex justify-around items-center px-4 pb-8 pt-4">
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] dark:hover:text-[#fec4b6] transition-colors active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] dark:hover:text-[#fec4b6] transition-colors active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="edit_square">edit_square</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Studio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] dark:hover:text-[#fec4b6] transition-colors active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="auto_awesome">auto_awesome</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Inspiration</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-[#fec4b6] dark:bg-[#95442e] text-[#7a4f44] dark:text-white rounded-full px-5 py-1.5 active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Profile</span>
+</a>
+</div>
+</nav>
+</body></html>

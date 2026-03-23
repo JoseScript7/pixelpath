@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#31120a",
+              "primary-fixed": "#ffdbd2",
+              "surface": "#fcf9f3",
+              "on-surface-variant": "#55433e",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#f2b9ab",
+              "secondary-fixed": "#ffdbd2",
+              "on-error": "#ffffff",
+              "outline-variant": "#dbc1bb",
+              "secondary": "#7f5348",
+              "primary-container": "#b45b44",
+              "on-secondary-fixed-variant": "#643c32",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e5e2dc",
+              "on-primary-fixed-variant": "#7a2f1c",
+              "on-tertiary-fixed-variant": "#005144",
+              "primary": "#95442e",
+              "on-background": "#1c1c18",
+              "outline": "#88726d",
+              "on-tertiary": "#ffffff",
+              "tertiary": "#006859",
+              "surface-container": "#f0eee8",
+              "on-surface": "#1c1c18",
+              "tertiary-fixed-dim": "#68d9c2",
+              "tertiary-container": "#008471",
+              "inverse-on-surface": "#f3f0ea",
+              "surface-dim": "#dcdad4",
+              "on-secondary": "#ffffff",
+              "surface-bright": "#fcf9f3",
+              "surface-container-high": "#ebe8e2",
+              "tertiary-fixed": "#86f6dd",
+              "inverse-primary": "#ffb4a2",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#f4fffa",
+              "primary-fixed-dim": "#ffb4a2",
+              "on-tertiary-fixed": "#00201a",
+              "on-primary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fcf9f3",
+              "on-secondary-container": "#7a4f44",
+              "secondary-container": "#fec4b6",
+              "on-primary-container": "#fffbff",
+              "on-primary-fixed": "#3c0800",
+              "surface-container-low": "#f6f3ed",
+              "inverse-surface": "#31312d",
+              "surface-variant": "#e5e2dc",
+              "surface-tint": "#984631"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 -4px 40px rgba(85, 67, 62, 0.06);
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            background: rgba(252, 249, 243, 0.8);
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-background font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<header class="w-full top-0 sticky z-50 bg-[#fcf9f3] dark:bg-stone-950">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="text-[#95442e] dark:text-[#fec4b6] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-newsreader font-bold text-[#95442e] dark:text-[#fec4b6] text-2xl tracking-tight">Studio</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-8">
+<span class="text-[#95442e] dark:text-[#fec4b6] font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold cursor-pointer">Home</span>
+<span class="text-[#95442e] dark:text-[#fec4b6] font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold cursor-pointer">Studio</span>
+<span class="text-stone-500 dark:text-stone-400 font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold cursor-pointer hover:text-[#95442e] transition-colors">Inspiration</span>
+</nav>
+<button class="text-[#95442e] dark:text-[#fec4b6] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+</div>
+</div>
+<div class="bg-[#f0eee8] dark:bg-stone-900 h-[1px] w-full"></div>
+</header>
+<main class="flex flex-col h-[calc(100vh-73px)] relative overflow-hidden">
+<section class="h-[60%] w-full relative group overflow-hidden">
+<img alt="Photorealistic living room render" class="w-full h-full object-cover" data-alt="360 degree photorealistic furnished modern living room render" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhUr-mOrOecQX3n7H-kYL982tiTjoSw554G27S8T2WF4a7ttFnFfWYcxsdJndHzxEEM6KjFlLb804ECXYAI1ExnrdQcf8fcGgq3_5RlJtHmLfQ8itadDDSK5IndYE2Pem7mdlayp-lUbergposOyTKJg1D92vEk51N7fteepkMweywULYeZJKzdwgzoD5ozGgJ6mJSL90knRB8kA2ECToPV-EI8om4kwF4LJJRDTbzMHNlDk4nLHxp1wdFR_OohXCgfl5lyCp8W6uI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-transparent pointer-events-none"></div>
+<div class="absolute top-6 left-6 flex flex-col gap-4">
+<div class="glass-panel px-5 py-2.5 rounded-full editorial-shadow border border-outline-variant/10 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="text-on-surface-variant font-semibold text-sm tracking-tight">Est. $1,250</span>
+</div>
+<div class="flex flex-col gap-2">
+<div class="w-12 h-12 rounded-full glass-panel flex items-center justify-center text-primary editorial-shadow cursor-pointer hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">zoom_in</span>
+</div>
+<div class="w-12 h-12 rounded-full glass-panel flex items-center justify-center text-primary editorial-shadow cursor-pointer hover:scale-105 transition-transform">
+<span class="material-symbols-outlined">view_in_ar</span>
+</div>
+</div>
+</div>
+<div class="absolute right-6 top-1/2 -translate-y-1/2 flex flex-col items-center gap-4 glass-panel py-6 px-3 rounded-full editorial-shadow border border-outline-variant/10">
+<span class="material-symbols-outlined text-on-surface-variant text-lg">wb_sunny</span>
+<div class="h-40 w-1.5 bg-surface-container-highest rounded-full relative overflow-hidden cursor-pointer group/slider">
+<div class="absolute bottom-0 left-0 w-full h-1/2 bg-primary-container rounded-full"></div>
+<div class="absolute bottom-1/2 left-1/2 -translate-x-1/2 translate-y-1/2 w-4 h-4 bg-white rounded-full shadow-md border-2 border-primary ring-4 ring-white/20"></div>
+</div>
+<span class="material-symbols-outlined text-on-surface-variant text-lg">dark_mode</span>
+</div>
+<div class="absolute bottom-6 left-6 flex items-center bg-surface-container-lowest/90 backdrop-blur-md rounded-full p-1.5 editorial-shadow">
+<button class="px-4 py-2 rounded-full text-xs font-bold tracking-widest uppercase transition-all duration-300 text-stone-500 hover:text-primary">2D</button>
+<button class="px-4 py-2 rounded-full text-xs font-bold tracking-widest uppercase transition-all duration-300 text-stone-500 hover:text-primary">3D</button>
+<button class="px-6 py-2 rounded-full text-xs font-bold tracking-widest uppercase transition-all duration-300 bg-primary text-on-primary shadow-lg shadow-primary/20">360</button>
+</div>
+</section>
+<section class="h-[40%] bg-surface-container-lowest relative z-10 editorial-shadow rounded-t-[3rem] -mt-10 pt-12 px-8 flex flex-col gap-8">
+<div class="max-w-4xl mx-auto w-full flex flex-col gap-8 flex-1">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline text-3xl text-on-surface italic leading-none mb-1">Canvas Editor</h2>
+<p class="text-on-surface-variant/70 text-sm">Refining your Parisian Industrial Loft</p>
+</div>
+<div class="flex gap-2">
+<button class="px-6 py-2.5 bg-secondary-container text-on-secondary-container rounded-full font-semibold text-sm hover:opacity-90 transition-opacity">
+                            View Sources
+                        </button>
+<button class="px-6 py-2.5 bg-primary text-on-primary rounded-full font-semibold text-sm shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform active:scale-95">
+                            Purchase Design
+                        </button>
+</div>
+</div>
+<div class="relative flex-1 flex flex-col justify-end pb-8">
+<div class="flex flex-wrap gap-2 mb-4">
+<span class="text-[10px] font-bold tracking-[0.2em] uppercase text-on-surface-variant/40 block mb-1 w-full">Quick Actions</span>
+<button class="bg-surface-container-low px-4 py-2 rounded-full text-xs font-medium text-on-surface-variant border border-outline-variant/20 hover:bg-primary-fixed transition-colors">Add Area Rug</button>
+<button class="bg-surface-container-low px-4 py-2 rounded-full text-xs font-medium text-on-surface-variant border border-outline-variant/20 hover:bg-primary-fixed transition-colors">Change to Walnut</button>
+<button class="bg-surface-container-low px-4 py-2 rounded-full text-xs font-medium text-on-surface-variant border border-outline-variant/20 hover:bg-primary-fixed transition-colors">More Daylight</button>
+</div>
+<div class="relative group">
+<input class="w-full bg-surface-container-highest/50 border-none rounded-2xl py-6 pl-6 pr-32 text-on-surface placeholder:text-on-surface-variant/40 focus:ring-2 focus:ring-primary/20 focus:bg-white transition-all text-lg font-newsreader italic" placeholder='Try "make it a cozy reading nook"...' type="text"/>
+<div class="absolute right-3 top-1/2 -translate-y-1/2 flex items-center gap-2">
+<button class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-on-surface-variant hover:bg-primary-fixed transition-colors">
+<span class="material-symbols-outlined">mic</span>
+</button>
+<button class="h-12 px-6 rounded-xl bg-primary text-on-primary flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined text-lg">auto_awesome</span>
+<span class="text-sm font-bold uppercase tracking-wider">Generate</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-8 pt-4 bg-[#fcf9f3]/80 dark:bg-stone-950/80 backdrop-blur-xl z-[60] shadow-[0_-4px_40px_rgba(85,67,62,0.06)] rounded-t-[32px] md:hidden">
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] transition-colors active:scale-90 duration-300">
+<span class="material-symbols-outlined">home</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-[#fec4b6] dark:bg-[#95442e] text-[#7a4f44] dark:text-white rounded-full px-5 py-1.5 transition-transform active:scale-90 duration-300">
+<span class="material-symbols-outlined">edit_square</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold mt-1">Studio</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] transition-colors active:scale-90 duration-300">
+<span class="material-symbols-outlined">auto_awesome</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold mt-1">Inspiration</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] transition-colors active:scale-90 duration-300">
+<span class="material-symbols-outlined">person</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold mt-1">Profile</span>
+</div>
+</footer>
+</body></html>

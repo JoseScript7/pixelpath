@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Plus+Jakarta+Sans:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#31120a",
+              "primary-fixed": "#ffdbd2",
+              "surface": "#fcf9f3",
+              "on-surface-variant": "#55433e",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#f2b9ab",
+              "secondary-fixed": "#ffdbd2",
+              "on-error": "#ffffff",
+              "outline-variant": "#dbc1bb",
+              "secondary": "#7f5348",
+              "primary-container": "#b45b44",
+              "on-secondary-fixed-variant": "#643c32",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e5e2dc",
+              "on-primary-fixed-variant": "#7a2f1c",
+              "on-tertiary-fixed-variant": "#005144",
+              "primary": "#95442e",
+              "on-background": "#1c1c18",
+              "outline": "#88726d",
+              "on-tertiary": "#ffffff",
+              "tertiary": "#006859",
+              "surface-container": "#f0eee8",
+              "on-surface": "#1c1c18",
+              "tertiary-fixed-dim": "#68d9c2",
+              "tertiary-container": "#008471",
+              "inverse-on-surface": "#f3f0ea",
+              "surface-dim": "#dcdad4",
+              "on-secondary": "#ffffff",
+              "surface-bright": "#fcf9f3",
+              "surface-container-high": "#ebe8e2",
+              "tertiary-fixed": "#86f6dd",
+              "inverse-primary": "#ffb4a2",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#f4fffa",
+              "primary-fixed-dim": "#ffb4a2",
+              "on-tertiary-fixed": "#00201a",
+              "on-primary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fcf9f3",
+              "on-secondary-container": "#7a4f44",
+              "secondary-container": "#fec4b6",
+              "on-primary-container": "#fffbff",
+              "on-primary-fixed": "#3c0800",
+              "surface-container-low": "#f6f3ed",
+              "inverse-surface": "#31312d",
+              "surface-variant": "#e5e2dc",
+              "surface-tint": "#984631"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Plus Jakarta Sans", "sans-serif"],
+              "label": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-newsreader { font-family: 'Newsreader', serif; }
+        .font-plus-jakarta { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .hide-scrollbar::-webkit-scrollbar { display: none; }
+        .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen pb-32">
+<!-- Top App Bar -->
+<header class="w-full top-0 sticky z-50 bg-[#fcf9f3] dark:bg-stone-950">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#95442e] dark:text-[#fec4b6]">arrow_back</span>
+<h1 class="font-newsreader italic text-2xl tracking-tight text-[#95442e] dark:text-[#fec4b6]">Studio</h1>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#95442e] dark:text-[#fec4b6]">account_circle</span>
+</div>
+</div>
+<div class="bg-[#f0eee8] dark:bg-stone-900 h-[1px] w-full"></div>
+</header>
+<main class="max-w-7xl mx-auto px-6 pt-8 space-y-12">
+<!-- Welcome Header -->
+<section class="space-y-1">
+<h2 class="font-newsreader text-4xl md:text-5xl font-light tracking-tight text-on-surface">Good morning, Maya</h2>
+<p class="text-on-surface-variant text-lg">Your sanctuary is waiting to be refined.</p>
+</section>
+<!-- Curated Trends Carousel -->
+<section class="space-y-6">
+<div class="flex items-baseline justify-between">
+<h3 class="font-newsreader text-2xl italic">Curated for you</h3>
+<button class="text-primary font-semibold text-sm tracking-wide uppercase">View All</button>
+</div>
+<div class="flex gap-6 overflow-x-auto hide-scrollbar -mx-6 px-6">
+<!-- Trend Card 1 -->
+<div class="flex-shrink-0 w-72 h-[400px] relative group rounded-xl overflow-hidden cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Interior scene showing warm minimalism aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVPe4EmdrsYRG0dWVYIb7D2w2ASO_09H5A3IMwdRjib4tACkNPXjbiAkKDDumkqxBzIuaa0TV0_0GT87T0s-wb20txCLnYUaxfPNshgkDjb5xbZ6_PMQqxeriWYnngbQLmRTEe1HVxyj0fjNFEbZ6s_cyBoNiGjYu-I4r3y67dzhkpJwYSHlZHd8_HqmyQ00nr3DPSzW4IFkfUQiGIg51ZtaL8puTX7CNethIz0KKTGzQtSMfa8NuhibnOGZD-4izHV0ys8kbID08N"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<p class="text-xs uppercase tracking-widest font-bold opacity-80 mb-1">Aesthetic</p>
+<h4 class="font-newsreader text-2xl italic">Warm Minimalism</h4>
+</div>
+</div>
+<!-- Trend Card 2 -->
+<div class="flex-shrink-0 w-72 h-[400px] relative group rounded-xl overflow-hidden cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Modern Scandinavian living room interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ3YH4H3O35Pq4WlwljH11xPc_KogbTietMpnpjxxvOeAYBD3Wubf1rB0z0OXEN-nNNvbDzpdeQSLnWS_JfLK5MI_xSEy0qNBHO2Ax2YOws2woTDHrZlRx9vgPWcJv8pPAdEr6h2Csy_mUFj-aXAOJGPEjfLwFX9ogb6nd0_Rlst_cb3SJ8HBt3Wt8y5-O8iBjeRvS6WP-Wv_yicH_hLvlWWYDS-3B88smm7NKTQQgj9xwfS_q5hY7jYPmractNqac9vcgdc0y7Q7k"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<p class="text-xs uppercase tracking-widest font-bold opacity-80 mb-1">Trends</p>
+<h4 class="font-newsreader text-2xl italic">Scandi Reimagined</h4>
+</div>
+</div>
+<!-- Trend Card 3 -->
+<div class="flex-shrink-0 w-72 h-[400px] relative group rounded-xl overflow-hidden cursor-pointer">
+<img class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Dark academia style home office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj8se3fXvZBlgCE7pOPkKaP6KPNq9iFUWx5etH1TGpKPQYQfK2Y5dfN51rUCm8ZMmsBLenIIOoYX-EN9QphgXG156J9YjErlhiNL0V7SSRtGoRGrqcxsoC_j8WNPbSJjE7FHnE2UZN8oSxx1jT9jB30k6xj5xzF7twEg1DttG-0JfbhTUNVZbO6a9FJdJJox9vDlLotAMXpYBET7d82rkHB1B0vA3C6wjEFXfxT2awib2FLaLnc8HZCdyX6ASWKUam8kkSlEUcfdoB"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6 text-white">
+<p class="text-xs uppercase tracking-widest font-bold opacity-80 mb-1">Curation</p>
+<h4 class="font-newsreader text-2xl italic">Earthy Textures</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Your Spaces (Editorial Style List) -->
+<section class="space-y-8 pb-12">
+<h3 class="font-newsreader text-3xl">Your Spaces</h3>
+<div class="space-y-12">
+<!-- Space Card 1 -->
+<div class="relative flex flex-col md:flex-row gap-8 items-center">
+<div class="w-full md:w-3/5 aspect-[4/3] rounded-xl overflow-hidden shadow-[0_20px_50px_rgba(85,67,62,0.1)]">
+<img class="w-full h-full object-cover" data-alt="Elegant bright living room space" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJq9jQKuGrGL2oSNHRD_Z5zBLQNStaY_nne4nkyZLAlUaZsXgF2CdXzV5QCHflyPfKvnui_psUpuUARRev7JXgdymFZ_7ol-xsQRA2NNGraQOGpaVshT_w_IOdoBz_KzURmqEy_brW2OLe42q-ss97YxoMfnYaPEghSMOdRvCf_5vvDTL-XJ9JGwuQfaSSoeMM-OoyOhtKcjy8Im6O-B_qabFTaJE_wW7HULlcOCdcg_ziLanUqXBQSBTHcql4GVfiy7T_RveCMPap"/>
+</div>
+<div class="w-full md:w-2/5 md:-ml-16 bg-surface-container-lowest p-8 md:p-12 rounded-lg shadow-xl z-10">
+<span class="text-primary font-bold text-xs uppercase tracking-[0.2em] mb-4 block">Master Project</span>
+<h4 class="font-newsreader text-3xl mb-4 italic">Living Room</h4>
+<div class="flex items-center gap-2 text-on-surface-variant mb-6">
+<span class="material-symbols-outlined text-sm">inventory_2</span>
+<span class="font-medium">6 items curated</span>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity flex items-center gap-2">
+                            View Canvas
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Space Card 2 -->
+<div class="relative flex flex-col md:flex-row-reverse gap-8 items-center">
+<div class="w-full md:w-3/5 aspect-[4/3] rounded-xl overflow-hidden shadow-[0_20px_50px_rgba(85,67,62,0.1)]">
+<img class="w-full h-full object-cover" data-alt="Modern minimal kitchen interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDya8J-0c3soJsDe6MTu4epyXHsIlGvYmws4YQKjNJdUjXZeWe03E0JiFb43VnfveErXzvqWJhMW8NEMf5vk_VCPANLsvsVsmWwhoU1lqX5Wn7BNTBvYJmwcGaut0HdCEZKcsYm5YXnQvcq5dLfrPqojsnEv85rhEMb4dNDuUuMnjwYQfH1qnBqpP0Pq-mEq82tUxZ-acBYOltHIh98hkhxFYcsPPw82SlUYdN8KOmhJ6NbdC_6v95yER2f9ADZ2vfa6wsQODoJvrdR"/>
+</div>
+<div class="w-full md:w-2/5 md:-mr-16 bg-surface-container-lowest p-8 md:p-12 rounded-lg shadow-xl z-10">
+<span class="text-primary font-bold text-xs uppercase tracking-[0.2em] mb-4 block">Recent Update</span>
+<h4 class="font-newsreader text-3xl mb-4 italic">Modern Kitchen</h4>
+<div class="flex items-center gap-2 text-on-surface-variant mb-6">
+<span class="material-symbols-outlined text-sm">inventory_2</span>
+<span class="font-medium">12 items curated</span>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity flex items-center gap-2">
+                            View Canvas
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB: Scan New Space -->
+<div class="fixed bottom-32 right-6 z-50">
+<button class="flex items-center gap-3 bg-primary text-on-primary pl-4 pr-6 py-4 rounded-full shadow-[0_12px_32px_rgba(149,68,46,0.3)] hover:scale-105 active:scale-95 transition-all duration-300">
+<span class="material-symbols-outlined p-2 bg-primary-container rounded-full">photo_camera</span>
+<span class="font-bold tracking-tight">Scan New Space</span>
+</button>
+</div>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-[32px] bg-[#fcf9f3]/80 dark:bg-stone-950/80 backdrop-blur-xl shadow-[0_-4px_40px_rgba(85,67,62,0.06)] px-4 pb-8 pt-4 flex justify-around items-center">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] dark:hover:text-[#fec4b6] transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">home</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Home</span>
+</a>
+<!-- Studio (Active) -->
+<a class="flex flex-col items-center justify-center bg-[#fec4b6] dark:bg-[#95442e] text-[#7a4f44] dark:text-white rounded-full px-5 py-1.5 active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined mb-1">edit_square</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Studio</span>
+</a>
+<!-- Inspiration -->
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] dark:hover:text-[#fec4b6] transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">auto_awesome</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Inspiration</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] dark:hover:text-[#fec4b6] transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Profile</span>
+</a>
+</nav>
+</body></html>

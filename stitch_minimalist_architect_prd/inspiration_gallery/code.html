@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed": "#31120a",
+              "primary-fixed": "#ffdbd2",
+              "surface": "#fcf9f3",
+              "on-surface-variant": "#55433e",
+              "error": "#ba1a1a",
+              "secondary-fixed-dim": "#f2b9ab",
+              "secondary-fixed": "#ffdbd2",
+              "on-error": "#ffffff",
+              "outline-variant": "#dbc1bb",
+              "secondary": "#7f5348",
+              "primary-container": "#b45b44",
+              "on-secondary-fixed-variant": "#643c32",
+              "on-error-container": "#93000a",
+              "surface-container-highest": "#e5e2dc",
+              "on-primary-fixed-variant": "#7a2f1c",
+              "on-tertiary-fixed-variant": "#005144",
+              "primary": "#95442e",
+              "on-background": "#1c1c18",
+              "outline": "#88726d",
+              "on-tertiary": "#ffffff",
+              "tertiary": "#006859",
+              "surface-container": "#f0eee8",
+              "on-surface": "#1c1c18",
+              "tertiary-fixed-dim": "#68d9c2",
+              "tertiary-container": "#008471",
+              "inverse-on-surface": "#f3f0ea",
+              "surface-dim": "#dcdad4",
+              "on-secondary": "#ffffff",
+              "surface-bright": "#fcf9f3",
+              "surface-container-high": "#ebe8e2",
+              "tertiary-fixed": "#86f6dd",
+              "inverse-primary": "#ffb4a2",
+              "error-container": "#ffdad6",
+              "on-tertiary-container": "#f4fffa",
+              "primary-fixed-dim": "#ffb4a2",
+              "on-tertiary-fixed": "#00201a",
+              "on-primary": "#ffffff",
+              "surface-container-lowest": "#ffffff",
+              "background": "#fcf9f3",
+              "on-secondary-container": "#7a4f44",
+              "secondary-container": "#fec4b6",
+              "on-primary-container": "#fffbff",
+              "on-primary-fixed": "#3c0800",
+              "surface-container-low": "#f6f3ed",
+              "inverse-surface": "#31312d",
+              "surface-variant": "#e5e2dc",
+              "surface-tint": "#984631"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        background-color: #fcf9f3;
+      }
+      .font-newsreader { font-family: 'Newsreader', serif; }
+      .font-plus-jakarta { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen">
+<!-- TopAppBar -->
+<nav class="bg-[#fcf9f3] dark:bg-stone-950 w-full top-0 sticky z-40">
+<div class="flex items-center justify-between px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<button class="text-[#95442e] dark:text-[#fec4b6] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<h1 class="font-newsreader font-bold text-[#95442e] dark:text-[#fec4b6] text-2xl tracking-tight">Studio</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-[#95442e] dark:text-[#fec4b6] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</div>
+<div class="bg-[#f0eee8] dark:bg-stone-900 h-[1px] w-full"></div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="max-w-7xl mx-auto px-6 pt-12 pb-32">
+<!-- Header Section -->
+<header class="mb-20">
+<h2 class="font-headline italic text-5xl md:text-7xl text-on-surface-variant tracking-tight mb-4">Saved Styles</h2>
+<p class="font-body text-lg text-outline max-w-lg leading-relaxed">
+                A curated sanctuary of your favorite aesthetics. Every mood, every texture, carefully preserved for your next project.
+            </p>
+</header>
+<!-- Inspiration Grid: Bento-style Asymmetric Layout -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
+<!-- Category 1: Bohemian Chic (Large / Portrait) -->
+<div class="lg:col-span-7 flex flex-col group">
+<div class="relative overflow-hidden rounded-xl bg-surface-container aspect-[4/5] md:aspect-auto md:h-[600px] transition-transform duration-500 hover:scale-[1.01]">
+<img alt="" class="w-full h-full object-cover" data-alt="Bohemian chic interior with plants and textured textiles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdU5W-gXD8bD5eB2ZPIPH8drXS1QT6roCnL2r1dCzS34MomnuW_uZmFpeC01vxQEp5OMhAKYIe3njs84uW100d09T5YhpwlPqDd0UDgJF3-HyJ3rnrYIQcm6HZ_Y8nqUK9X3oO4e2vvepaDzwzrocFEtenbnbQ484YiN8ZIdjhhKBbhiVBk6PMFTm8s1Rqr0JLZcqjSrA1gVrJvi5qMfpkZHhBGCfkkGkqh_nDdVK9eThcw7NC1ofZwDO2eqgxFvzAsbmAekm_YnlW"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent opacity-60"></div>
+<div class="absolute bottom-10 left-10 text-white">
+<span class="font-label uppercase tracking-widest text-xs mb-2 block opacity-80">Collection</span>
+<h3 class="font-headline text-4xl italic">Bohemian Chic</h3>
+</div>
+</div>
+<div class="mt-6 flex justify-between items-center px-2">
+<div class="flex flex-col">
+<span class="font-body font-semibold text-xl text-on-surface">Bohemian Chic</span>
+<span class="font-body text-sm text-outline">124 Designs</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Category 2: Japandi (Standard) -->
+<div class="lg:col-span-5 flex flex-col pt-0 lg:pt-24 group">
+<div class="relative overflow-hidden rounded-lg bg-surface-container aspect-square transition-transform duration-500 hover:scale-[1.01]">
+<img alt="" class="w-full h-full object-cover" data-alt="Minimalist Japandi living room with wooden furniture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlKqfrKlYfiLkgtNnYJNqyBdjZ-NrpDICMMbwoY3dzvFinSPPxNMuS_gYWElatG-Ad-sZ43akuASKhguHJqjSqD74I4DxpZ4SrNeqE8FePu-XoxRVUvgZ9sK0XPuMRkbI0UZAGz-jgFberEio5ie4Xd7tVS2EI2GpCI1FRPRL-ay0ARImKDiD7iO6fRRUwXVbzWCbE1yygbHGcFyeiE2AebrJCh9y2PcgAz9F0wJlBNqsanfgvPK6f6l6ZO0EXWhVTAHfSr1Emdput"/>
+<div class="absolute inset-0 bg-gradient-to-tr from-on-surface/20 to-transparent"></div>
+</div>
+<div class="mt-6 flex justify-between items-center px-2">
+<div class="flex flex-col">
+<span class="font-body font-semibold text-xl text-on-surface">Japandi</span>
+<span class="font-body text-sm text-outline">124 Designs</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Category 3: Industrial Loft (Horizontal Breakout) -->
+<div class="lg:col-span-5 flex flex-col group">
+<div class="relative overflow-hidden rounded-lg bg-surface-container aspect-square lg:aspect-[4/5] transition-transform duration-500 hover:scale-[1.01]">
+<img alt="" class="w-full h-full object-cover" data-alt="Industrial loft with exposed brick and leather sofa" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaq2sGqtOp47Fq1xSee-O9NwqodjuHog3TbO_knIfvtXrwIPjiFh1kOZEFOIu23q-SdE0BUCb55CP1binCVR_KnB7KycAUzMchtcyQU1xKndhTp4AUZQhIAW2sykXLNDl86leZyOkXIUB-mYQchzLJTNWUPt0BX3kgIVQKpVK5KIJhaYaOYXcrWZnR0BJ11ckSIFzXbWn-BIaEgtnurXEYBTqyDrnBbc0SaqIbNMj9gWaCUKOB3TvyAqEATgIWog6R-EA2oEOWi2Tc"/>
+</div>
+<div class="mt-6 flex justify-between items-center px-2">
+<div class="flex flex-col">
+<span class="font-body font-semibold text-xl text-on-surface">Industrial Loft</span>
+<span class="font-body text-sm text-outline">124 Designs</span>
+</div>
+<button class="w-12 h-12 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Category 4: Desert Modern (Extended Editorial) -->
+<div class="lg:col-span-7 flex flex-col group lg:-mt-12">
+<div class="relative overflow-hidden rounded-xl bg-surface-container aspect-video transition-transform duration-500 hover:scale-[1.01]">
+<img alt="" class="w-full h-full object-cover" data-alt="Desert modern architecture with warm earth tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9LMwG7cvJJbtFyV6GBT6xjw4EiFgzfDOfrq2YQuhi_x6N5U9GvpwXU0a0yaX8u1Q0P9tw7J50ZPodkxXwSEmjORFUjAlU-ctUaVsjx-81dO5sETauXb8eRLtuZuZ6WyGLr-ymsys0SawtAXkHcZlYwn14A8VZZtm7FlFn7uGV2CN8YF2EEOLcFXWza9d8x58mYP0obbJuYNkaJqsaOJGl-uSZQXEXRr8dwpZn-w9JXurAnLD6mtc9KIlj4R6VpVtWU8N2Cago8npa"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-multiply"></div>
+</div>
+<!-- Editorial Float Overlay -->
+<div class="relative -mt-20 ml-auto mr-12 bg-surface-container-lowest p-8 rounded-lg shadow-[0_-4px_40px_rgba(85,67,62,0.06)] max-w-xs z-10 transition-transform duration-300 group-hover:-translate-y-2">
+<div class="flex flex-col gap-2">
+<span class="font-label uppercase tracking-widest text-[10px] text-primary font-bold">Featured Trend</span>
+<h4 class="font-body font-bold text-2xl text-on-surface">Desert Modern</h4>
+<span class="font-body text-sm text-outline">124 Designs saved to board</span>
+<div class="flex gap-2 mt-4">
+<div class="w-10 h-10 rounded-full bg-secondary-container"></div>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest"></div>
+<div class="w-10 h-10 rounded-full bg-outline-variant"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Secondary CTA: Explore More -->
+<section class="mt-32 text-center py-20 bg-surface-container-low rounded-xl">
+<h3 class="font-headline italic text-4xl text-on-surface mb-6">Didn't find what you were looking for?</h3>
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full font-body font-bold hover:opacity-90 active:scale-95 transition-all">
+                Browse New Categories
+            </button>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50">
+<!-- The Shell Logic: Background and Shape -->
+<div class="bg-[#fcf9f3]/80 dark:bg-stone-950/80 backdrop-blur-xl shadow-[0_-4px_40px_rgba(85,67,62,0.06)] rounded-t-[32px] px-4 pb-8 pt-4">
+<div class="max-w-md mx-auto flex justify-around items-center">
+<!-- Home -->
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] dark:hover:text-[#fec4b6] transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="home">home</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Home</span>
+</a>
+<!-- Studio -->
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] dark:hover:text-[#fec4b6] transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="edit_square">edit_square</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Studio</span>
+</a>
+<!-- Inspiration (ACTIVE) -->
+<a class="flex flex-col items-center justify-center bg-[#fec4b6] dark:bg-[#95442e] text-[#7a4f44] dark:text-white rounded-full px-5 py-1.5 active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Inspiration</span>
+</a>
+<!-- Profile -->
+<a class="flex flex-col items-center justify-center text-stone-500 dark:text-stone-400 px-5 py-1.5 hover:text-[#95442e] dark:hover:text-[#fec4b6] transition-colors active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined mb-1" data-icon="person">person</span>
+<span class="font-plus-jakarta text-[11px] uppercase tracking-widest font-semibold">Profile</span>
+</a>
+</div>
+</div>
+</nav>
+</body></html>
